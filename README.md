@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/oyenn86/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 [![reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/oyenn86/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 
-Who, me? A chubby orange cat sits on the keyboard caught in the act: one paw raised in innocent denial, the other still planted on the keys, while the monitor glows with ASDFGHJKL gibberish and a MEOW that has already been sent. The mouse is squashed, the coffee is spilled, and the face denies everything.
+Who, me? A chubby orange cat sits squarely on the keyboard, caught in the act: one paw raised in innocent denial, the other still planted on the keys, while the monitor behind it glows with ASDFGHJKL gibberish and a MEOW that has already been sent. The mouse is squashed under its tail, the coffee cup is tipped over, and the wide-eyed face denies absolutely everything.
 
 ## Run it
 
