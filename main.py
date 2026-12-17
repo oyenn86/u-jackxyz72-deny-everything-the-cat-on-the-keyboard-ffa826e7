@@ -60,6 +60,9 @@ def main() -> None:
     except OSError:
         with open("entry.png", "wb") as fh:
             fh.write(data)
+        print("wrote entry.png (fallback, /output not writable)")
+    else:
+        print(f"wrote {target} ({len(data)} bytes)")
 
 
 if __name__ == "__main__":
